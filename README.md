@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Diego 👋
 
-<!--
-**diegoizquierdo12/diegoizquierdo12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently studying Management: Big Data & Analytics at Universidad de Palermo (Buenos Aires, Argentina) and passionate about turning data into business insights.
 
-Here are some ideas to get you started:
+### 🛠️ Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages & Analysis:** Python · SQL · Excel  
+**BI & Visualization:** Power BI · Tableau · Power Query  
+**Automation:** Power Automate · Make
+
+### 📜 Certifications
+
+- Google Data Analytics Professional Certificate
+- Microsoft Power BI Desktop for Business Intelligence
+- Power Automate: Complete Guide to Microsoft Power Automate
+
+### 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/diegoizquierdog) · izquierdodiego007@gmail.com
